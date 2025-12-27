@@ -1,6 +1,5 @@
 import { getProducts } from "@/api/products";
 import Image from "next/image";
-import React from "react";
 import { FaShoppingCart } from "react-icons/fa";
 import { FaImage } from "react-icons/fa6";
 

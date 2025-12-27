@@ -94,15 +94,15 @@ const Footer = () => {
             <ul>
               <li className="text-sm text-slate-300 mb-1">
                 <i className="fa fa-envelope" />
-                <span className="ml-1">info@shopnest.com</span>
+                <span className="ml-1">info@walmartebay.com</span>
               </li>
               <li className="text-sm text-slate-300 mb-1">
                 <i className="fa fa-map-marker-alt" />
-                <span className="ml-1">22nd Street, Manhattan, NYC</span>
+                <span className="ml-1">Shankhamul, Lalitpur, Nepal</span>
               </li>
               <li className="text-sm text-slate-300 mb-1">
                 <i className="fa fa-phone" />
-                <span className="ml-1">(+01) 4581618761</span>
+                <span className="ml-1">(+977) 9800000001</span>
               </li>
             </ul>
           </div>

@@ -2,6 +2,7 @@
 
 import { LOGIN_ROUTE } from "@/constants/routes";
 import { useRouter } from "next/navigation";
+import { useEffect } from "react";
 import { useSelector } from "react-redux";
 
 export default function OrderLayout({ children }) {
@@ -9,7 +10,13 @@ export default function OrderLayout({ children }) {
 
   const router = useRouter();
 
-  if (!user) router.push(LOGIN_ROUTE);
+  useEffect(() => {
+    if (!user) {
+      router.push(LOGIN_ROUTE);
+    }
+  }, [user, router]);
+
+  if (!user) return null;
 
   return (
     <div className="bg-slate-100 dark:bg-slate-800">
