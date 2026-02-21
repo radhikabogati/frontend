@@ -108,7 +108,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="flex flex-col md:flex-row items-center justify-between">
-          <p className="text-slate-400 text-sm">Copyright © 2025 ShopNest.</p>
+          <p className="text-slate-400 text-sm">Copyright © 2025 Walmart Ebay.</p>
           <div className="flex gap-5 mt-3 md:mt-0">
             <a href="#" className="text-sm text-slate-400 hover:underline">
               Privary Policy
